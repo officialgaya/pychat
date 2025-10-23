@@ -1,0 +1,14 @@
+[tool.poetry]
+name = "simple-chat"
+version = "0.1.0"
+description = "A simple chat application"
+authors = ["Your Name <youremail@example.com>"]
+license = "MIT"
+
+[tool.poetry.dependencies]
+python = "^3.8"
+# Add other dependencies here, e.g., flask = "^2.0"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
